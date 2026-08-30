@@ -66,12 +66,3 @@
   - **Username:** `delivery`  
   - **Password:** `deliverypass`  
 
-
-### Future Improvements 
-- Implement online payment methods
-- Make the website fully mobile-responsive
-- Enhance design & visual appeal
-- Add email verification for secure accounts
-- Deploy the website for real use
-- Create a separate delivery application and connect it to the system
-
